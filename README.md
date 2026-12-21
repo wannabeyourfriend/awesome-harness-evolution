@@ -517,6 +517,7 @@ Components that evolution methods edit.
 - **MemoBrain: Executive Memory as an Agentic Brain for Reasoning** — Qian et al., 2026-01. Separates executive memory from the working context, addressing the accumulation of reasoning traces and transient tool artifacts that strain bounded working memory.
 - **General Agentic Memory Via Deep Research** — Yan et al., 2025-11. Argues static pre-built memory suffers severe information loss and makes memory construction itself an agentic research process.
 - **Memory in the Age of AI Agents** — Hu et al., 2025-12. Survey of agent memory, and the standard citation for the episodic/semantic/procedural framing.
+- **[ReMynd](https://remyndai.com)** — Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 </details>
 
