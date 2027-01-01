@@ -505,6 +505,7 @@ Components that evolution methods edit.
 1. MemoBrain: Executive Memory as an Agentic Brain for Reasoning. [[Paper]](https://arxiv.org/abs/2601.08079) `arXiv 2026-01`
 1. General Agentic Memory Via Deep Research. [[Paper]](https://arxiv.org/abs/2511.18423) `arXiv 2025-11`
 1. Memory in the Age of AI Agents. [[Paper]](https://arxiv.org/abs/2512.13564) `arXiv 2025-12`
+1. Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction. [[Paper]](https://arxiv.org/abs/2611.10439) `arXiv 2026-11`
 
 
 <details>
@@ -517,6 +518,7 @@ Components that evolution methods edit.
 - **MemoBrain: Executive Memory as an Agentic Brain for Reasoning** — Qian et al., 2026-01. Separates executive memory from the working context, addressing the accumulation of reasoning traces and transient tool artifacts that strain bounded working memory.
 - **General Agentic Memory Via Deep Research** — Yan et al., 2025-11. Argues static pre-built memory suffers severe information loss and makes memory construction itself an agentic research process.
 - **Memory in the Age of AI Agents** — Hu et al., 2025-12. Survey of agent memory, and the standard citation for the episodic/semantic/procedural framing.
+- **Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction** — Wang et al., 2026-11. Distills user-agent trajectories into lessons and scopes each to a user-agent pair, user, agent, or everyone, by whom it helps and what it may disclose. With five users and seven agents, it raises pass rates by up to 16 points over no memory and 5 over a single global memory.
 
 </details>
 
